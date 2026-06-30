@@ -1,0 +1,64 @@
+POST http://localhost:8080/api/expenses
+Content-Type: application/json
+
+{
+  "title": "Groceries",
+  "amount": 45.5,
+  "category": "FOOD",
+  "expenseDate": "2026-06-29",
+  "note": "Weekly shopping"
+}
+
+###
+
+POST http://localhost:8080/api/expenses
+Content-Type: application/json
+
+{
+  "title": "Bus ticket",
+  "amount": 3.5,
+  "category": "TRANSPORT",
+  "expenseDate": "2026-06-30",
+  "note": "Morning ticket"
+}
+
+###
+
+GET http://localhost:8080/api/expenses
+
+###
+
+GET http://localhost:8080/api/expenses/1
+
+###
+
+PUT http://localhost:8080/api/expenses/1
+Content-Type: application/json
+
+{
+  "title": "Groceries and snacks",
+  "amount": 52.0,
+  "category": "FOOD",
+  "expenseDate": "2026-06-29",
+  "note": "Updated shopping"
+}
+
+###
+
+GET http://localhost:8080/api/expenses/category/FOOD
+
+###
+
+GET http://localhost:8080/api/expenses/date-range?start=2026-06-01&end=2026-06-30
+
+###
+
+GET http://localhost:8080/api/expenses/total
+
+###
+
+GET http://localhost:8080/api/expenses/total/category/FOOD
+
+###
+
+DELETE http://localhost:8080/api/expenses/1
